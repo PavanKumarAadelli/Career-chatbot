@@ -166,7 +166,7 @@ For issues, questions, or suggestions, please:
 **Pavan Kumar Aadelli**
 
 - GitHub: [@PavanKumarAadelli](https://github.com/PavanKumarAadelli)
-- LinkedIn: [Add your LinkedIn]
+- LinkedIn: [https://www.linkedin.com/in/pavan-kumar-aadelli-1998043a0/]
 
 ## ⭐ Show Your Support
 
