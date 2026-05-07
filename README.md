@@ -22,6 +22,8 @@ CareerCompass is an AI-powered chatbot that leverages cutting-edge LLM technolog
 - **Frontend Framework:** Streamlit
 - **Architecture:** Modular and scalable design
 
+## Live app - (https://career-chatbot-hzlp3ruvcb6raznhpvxmkk.streamlit.app/)
+
 ## 🚀 Quick Start
 
 ### Prerequisites
